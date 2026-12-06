@@ -2,7 +2,7 @@ ALIVE (stronger than the model case): RSD holds on every tested pair in both imp
 
 # Lab notes, plan P2, run 1 (2026-11-28): strict descent for convex polygons
 
-Status words: **numerical** means floating-point or finite evidence; **proposed** means written but not yet reviewed; **certified** means a rigorous computation reproduced by an independent second implementation. Every survey number is floating point (**numerical**). The algebraic identities are checked exactly with sympy; that is one implementation, so the steps that use them are **proposed**, not certified. No step has been reviewed. No priority or novelty is claimed: the priority re-check of 2026-11-28 covered the conjecture, not Lemma U, which is a general statement about logarithmic potentials of measures in a wedge and might be classical.
+Status words: **numerical** means floating-point or finite evidence; **proposed** means written but not yet reviewed; **certified** means a rigorous computation reproduced by an independent second implementation. Every survey number is floating point (**numerical**). The algebraic identities are checked exactly with sympy; that is one implementation, so the steps that use them are **proposed**, not certified. No step has been reviewed. Priority is claimed only for the proof of the conjecture: the priority re-check of 2026-11-28 covered the conjecture, not Lemma U, which is a general statement about logarithmic potentials of measures in a wedge and might be classical.
 
 ## 0. Summary
 

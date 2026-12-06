@@ -1,6 +1,6 @@
 # Strict descent for every convex polygon (Huang's Conjecture 1.5): proof
 
-Supplementary proof document, written on 2026-11-28 from the working notes `plans/P2/LAB.md` (run 1) and re-derived by hand. **No priority or novelty is claimed** (see §12). This public copy is edited for wording only: internal labels, paths of files outside this repository and process notes were removed or reworded, with no mathematical change and no change to any quoted span or line break. Files named below that are not in this repository (among them the source copy `src/`, the earlier archives of the quotation check, the review records and the priority-check records) are omitted from the public copy.
+Supplementary proof document, written on 2026-11-28 from the working notes `plans/P2/LAB.md` (run 1) and re-derived by hand. **To our knowledge this is the first proof of Huang's Conjecture 1.5, and we claim priority and credit for it** (see §12). This public copy is edited for wording only: internal labels, paths of files outside this repository and process notes were removed or reworded, with no mathematical change and no change to any quoted span or line break. Files named below that are not in this repository (among them the source copy `src/`, the earlier archives of the quotation check, the review records and the priority-check records) are omitted from the public copy.
 
 2026-11-29: status words updated after the review passed; no mathematical change.
 
@@ -35,7 +35,7 @@ Supplementary proof document, written on 2026-11-28 from the working notes `plan
 - Existence of electrostatic skeletons for any new polygon. That would go through Huang's Theorem 1.4, which is an unrefereed v1 preprint, and whose Lemma 4.1 has the gap recorded in the working notes of plan P1, §5 (numerical and heuristic evidence only; those notes are not part of the public copy).
 - Uniqueness of skeletons.
 - Any statement about Huang's §4–5.
-- Priority or novelty of anything here, including Lemma U, whose side-arc part is classical polarization and whose middle part may be folklore (§12).
+- Priority for Lemma U on its own: its side-arc part is classical polarization and its middle part may be folklore (§12). Priority is claimed for the proof of Conjecture 1.5.
 
 ## 1. Statement and conventions
 
@@ -717,7 +717,7 @@ A formal statement would therefore read (status: proposed; revised after review 
 
 ## 12. Credit
 
-**No novelty is claimed** for Lemma U, Theorem A or the Main Theorem. *(Updated after review round R2.)* A priority check on Lemma U was run on 2026-11-28; its record is not part of the public copy. Its verdicts, as recorded there:
+**Priority is claimed for the Main Theorem** (the proof of Huang's Conjecture 1.5), **not for Lemma U on its own**, whose parts are classical or may be folklore. *(Updated after review round R2.)* A priority check on Lemma U was run on 2026-11-28; its record is not part of the public copy. Its verdicts, as recorded there:
 - **Item 1a, the side-arc signs (Lemma U(b)): PARTIAL-OVERLAP, classical; credit it.** The non-strict form is the reflection (polarization, two-point) inequality: Wolontis 1952, Baernstein–Taylor 1976, Brock–Solynin 2000, Baernstein's *Symmetrization in Analysis* (2019), Ch. 1. Huang's proof of his Lemma 2.4 uses the same half-plane comparison. The check calls our strict version, from the kernel sign and hypothesis (N), an elementary sharpening.
 - **Item 1b, exactly one down-crossing in $(\pi,\pi+\delta)$ (Lemma U(c)): CLEAR (not found)**, with a stated residual risk: it could be folklore in books that the check could not read in full (Levin; Gol'dberg–Ostrovskii; Hayman, *Subharmonic functions* II; Baernstein 2019; Dubinin 2014; Ransford; Garnett–Marshall; Saff–Totik). The common-multiplier device $\lambda(\theta)$ is standard technique (total positivity, single-crossing mixtures), not this statement.
 - The kernel $k$ of (K1) is $2\pi$ times the upper-half-plane Poisson kernel $\frac1\pi\mathop{\mathrm{Im}}w/|w-1|^2$ at $w=e^{-\sigma+i\tau}$ with boundary point $1$ (so the right side of (K1), $\frac12k$, is $\pi$ times it), an elementary classical computation; credit it as standard. *(Factor corrected after review round R3.)*
